@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hi, I'm Rawikarn
 
-<!--
-**oyaai/oyaai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 💻 About Me
+I'm an **IT professional** who loves building and automating systems.  
+Passionate about clean code, efficiency, and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 Programming Languages & Skills
+- 🟢 **NodeJS**
+- 🍃 **Spring Boot**
+- 🐘 **PHP**
+- 💻 **Shell Script**
+- 🔷 **TypeScript**
+- ⚙️ **ETC.**
+
+## tech stack 
+- Grafana
+- loki
+- alloy
+- kibana
+---
+
+## 🌐 Connect with Me
+[![GitHub](https://img.shields.io/badge/GitHub-Rawikarn-black?style=flat&logo=github)](https://github.com/oyaai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rawikarn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/rawikarn-ketkaew-585683b9/)
+[![Email](https://img.shields.io/badge/Email-rawikarn@example.com-red?style=flat&logo=gmail)](mailto:rawikarn.k@gmail.com)
+
+---
+
+> “Code is like humor. When you have to explain it, it’s bad.” – Cory House
