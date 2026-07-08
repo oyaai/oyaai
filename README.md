@@ -22,6 +22,9 @@ Passionate about clean code, efficiency, and solving real-world problems through
 - kibana
 ---
 
+## AI 
+https://obum-app.vercel.app/
+
 ## 🌐 Connect with Me
 [![GitHub](https://img.shields.io/badge/GitHub-Rawikarn-black?style=flat&logo=github)](https://github.com/oyaai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rawikarn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/rawikarn-ketkaew-585683b9/)
